@@ -4,7 +4,7 @@
 
 **[최신 버전 다운로드](https://github.com/qrowan/yk-tax-desk-releases/releases/latest)**
 
-Windows 10/11, Intel·AMD 64비트 PC용입니다. 설치형 `YK-Tax-Desk-Setup-…-x64.exe`를 받으세요. ZIP은 압축을 풀어 실행하는 대체 배포본입니다.
+Windows 10/11, Intel·AMD 64비트 PC용입니다. 설치형 `YK-Tax-Desk-Setup-…-x64.exe`를 받으세요.
 
 처음에는 고객이 없는 빈 상태로 시작합니다. 고객 등록 → 업무 추가 → 파일 등록 순서로 시작하세요. 설정에서 별도 드라이브나 동기화 폴더를 백업 위치로 지정할 수 있습니다.
 
